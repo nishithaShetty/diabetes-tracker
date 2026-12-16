@@ -1,0 +1,211 @@
+.bs-analytics {
+  max-width: 1100px;
+}
+
+.bs-analytics__header {
+  margin-bottom: 20px;
+}
+
+.bs-analytics__title {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.02em;
+}
+
+.bs-analytics__subtitle {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+.bs-analytics__subtitle code {
+  font-size: 0.8125rem;
+  background: #f3f4f6;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.bs-analytics__banner {
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  margin-bottom: 16px;
+}
+
+.bs-analytics__banner--error {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+.bs-analytics__tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 20px;
+}
+
+.bs-analytics__tab {
+  padding: 12px 20px;
+  margin-bottom: -1px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: #6b7280;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.bs-analytics__tab:hover {
+  color: #374151;
+}
+
+.bs-analytics__tab.is-active {
+  color: #2563eb;
+  border-bottom-color: #2563eb;
+}
+
+.bs-analytics__loading {
+  color: #6b7280;
+  font-size: 0.9375rem;
+}
+
+.bs-analytics__panel-title {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.bs-analytics__panel-desc {
+  margin: 0 0 16px;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.bs-analytics__empty {
+  color: #9ca3af;
+  font-size: 0.9375rem;
+}
+
+.bs-analytics__chart-wrap {
+  width: 100%;
+  min-height: 420px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px 8px 8px;
+  box-sizing: border-box;
+}
+
+.bs-analytics__table-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.bs-analytics__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.bs-analytics__table thead {
+  background: #f9fafb;
+}
+
+.bs-analytics__table th {
+  text-align: left;
+  padding: 10px 14px;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.bs-analytics__th-narrow {
+  width: 88px;
+}
+
+.bs-analytics__row td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f3f4f6;
+  vertical-align: middle;
+  color: #374151;
+}
+
+.bs-analytics__row.is-open td {
+  background: #fafafa;
+}
+
+.bs-analytics__day-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 500;
+  color: #111827;
+  cursor: pointer;
+  text-align: left;
+}
+
+.bs-analytics__day-btn:hover {
+  color: #2563eb;
+}
+
+.bs-analytics__chevron {
+  font-size: 0.65rem;
+  color: #9ca3af;
+  width: 1rem;
+}
+
+.bs-analytics__linkish {
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-size: 0.875rem;
+  color: #2563eb;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.bs-analytics__detail-row td {
+  padding: 0;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f8fafc;
+}
+
+.bs-analytics__detail {
+  padding: 12px 16px 16px;
+}
+
+.bs-analytics__detail-table {
+  width: 100%;
+  max-width: 480px;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.bs-analytics__detail-table th {
+  text-align: left;
+  padding: 8px 10px;
+  background: #eef2f7;
+  color: #374151;
+  font-weight: 600;
+  border: 1px solid #e5e7eb;
+}
+
+.bs-analytics__detail-table td {
+  padding: 6px 10px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+}

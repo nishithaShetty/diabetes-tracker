@@ -1,0 +1,389 @@
+.ps-shell {
+  flex-shrink: 0;
+  min-height: 100vh;
+  box-sizing: border-box;
+  background: #f8f9fa;
+  color: #1f2937;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ps-blue: #2563eb;
+  --ps-blue-soft: #3b7ddd;
+  --ps-muted: #6b7280;
+  --ps-line: #e5e7eb;
+  --ps-active-bg: #e9ecef;
+  --ps-card-tint: rgba(99, 102, 241, 0.12);
+  transition: width 0.2s ease, flex-basis 0.2s ease;
+}
+
+/* Exactly one panel is mounted: narrow icon rail OR wide labeled sidebar */
+.ps-shell--slim {
+  width: 60px;
+  flex: 0 0 60px;
+  border-right: 1px solid var(--ps-line);
+}
+
+.ps-shell--expanded {
+  width: 260px;
+  flex: 0 0 260px;
+  border-right: 1px solid var(--ps-line);
+}
+
+.ps-slim {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 14px 0 12px;
+  box-sizing: border-box;
+}
+
+.ps-slim-nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 0;
+  overflow-y: auto;
+}
+
+.ps-slim-item {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.ps-slim-item:hover {
+  background: rgba(0, 0, 0, 0.04);
+  color: #111827;
+}
+
+.ps-slim-item.is-active {
+  background: var(--ps-active-bg);
+  color: #111827;
+}
+
+.ps-slim-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding-top: 8px;
+}
+
+.ps-iconbtn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.ps-iconbtn:hover {
+  background: rgba(0, 0, 0, 0.04);
+  color: #111827;
+}
+
+.ps-slim-brand-btn {
+  margin-bottom: 4px;
+  padding: 0;
+}
+
+.ps-slim-brand-btn .app-brand__mark {
+  width: 34px;
+  height: 34px;
+}
+
+.ps-slim-brand-btn .app-brand__icon {
+  width: 24px;
+  height: 24px;
+}
+
+.ps-slim-expand {
+  width: 36px;
+  height: 36px;
+  margin-top: 6px;
+  color: var(--ps-muted);
+}
+
+.ps-slim-expand:hover {
+  color: #374151;
+}
+
+.ps-icon-flip {
+  transform: scaleX(-1);
+}
+
+.ps-sparkle-ring {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--ps-blue);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+.ps-sparkle {
+  width: 20px;
+  height: 20px;
+}
+
+.ps-icon {
+  display: block;
+}
+
+.ps-expanded {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  min-width: 0;
+  padding: 14px 14px 16px;
+  overflow: hidden auto;
+}
+
+.ps-exp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 12px;
+}
+
+.ps-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.ps-brand-text {
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+  color: #111827;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ps-exp-header .app-brand {
+  flex: 1;
+  min-width: 0;
+}
+
+.ps-collapse-btn {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  color: var(--ps-muted);
+}
+
+.ps-collapse-btn:hover {
+  color: #374151;
+}
+
+.ps-divider {
+  height: 1px;
+  background: var(--ps-line);
+  margin: 0 -2px;
+}
+
+.ps-section {
+  padding: 12px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ps-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 40px;
+  padding: 0 10px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  font: inherit;
+  color: #374151;
+  text-align: left;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.ps-row:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.ps-placeholder {
+  color: #9ca3af;
+  font-size: 0.9375rem;
+}
+
+.ps-icon-muted {
+  flex-shrink: 0;
+  color: #6b7280;
+}
+
+.ps-badge {
+  margin-left: auto;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+  background: #eef0f3;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.ps-menu-block {
+  padding-top: 10px;
+}
+
+.ps-menu-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #9ca3af;
+  padding: 0 10px 8px;
+}
+
+.ps-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ps-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 40px;
+  padding: 0 10px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  font: inherit;
+  font-size: 0.9375rem;
+  color: #374151;
+  text-align: left;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.ps-menu-item:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.ps-menu-item.is-active {
+  background: var(--ps-active-bg);
+  color: #111827;
+}
+
+.ps-menu-item.is-active .ps-icon-muted {
+  color: #4b5563;
+}
+
+.ps-spacer {
+  flex: 1;
+  min-height: 12px;
+}
+
+.ps-upgrade {
+  background: var(--ps-card-tint);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 8px;
+}
+
+.ps-upgrade-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ps-upgrade-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.ps-sparkle-blue {
+  color: var(--ps-blue);
+  width: 20px;
+  height: 20px;
+}
+
+.ps-upgrade-plan {
+  font-size: 0.875rem;
+  color: #374151;
+  line-height: 1.35;
+}
+
+.ps-upgrade-plan strong {
+  font-weight: 700;
+  color: #111827;
+}
+
+.ps-upgrade-copy {
+  margin: 10px 0 12px;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--ps-muted);
+}
+
+.ps-upgrade-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ps-blue);
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.15s ease, transform 0.1s ease;
+}
+
+.ps-upgrade-btn:hover {
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.15);
+}
+
+.ps-upgrade-btn:active {
+  transform: translateY(1px);
+}
+
+.ps-bolt {
+  color: var(--ps-blue-soft);
+}
+
+.ps-prefs {
+  margin-top: 4px;
+}
